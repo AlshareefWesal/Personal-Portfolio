@@ -26,4 +26,4 @@ A simple and personalized portfolio website with a soft pink design and interact
 
 Wesal Ibrahim Alshareef
 
-Computer Science Student at Taif University
+CS Student at Taif University
